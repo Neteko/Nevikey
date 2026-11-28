@@ -44,3 +44,11 @@ To install from Releases, drag `Nevikey.app` from `Nevikey.dmg` to `/Application
 ## Giấy phép / License
 
 Phát hành theo giấy phép [GPL-3.0](LICENSE). Dự án được fork và phát triển tiếp từ [Vikey](https://github.com/tonyminibot/Vikey) của Tony Dinh (Đinh Quang Trung, [@trungdq88](https://github.com/trungdq88)), dựa trên nền tảng [OpenKey](https://github.com/tuyenvm/OpenKey) của Tuyen Mai. Danh sách đầy đủ nguồn mã và dữ liệu thống kê từ ngữ nằm trong [ACKNOWLEDGEMENTS.md](ACKNOWLEDGEMENTS.md).
+
+## Ủng hộ / Donate
+
+Có thể donate ở đây để sửa lỗi và cập nhật dự án khi macOS ra bản mới nhanh hơn :))
+
+<p>
+  <img src="docs/qr.png" alt="Donate QR" width="240">
+</p>
