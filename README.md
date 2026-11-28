@@ -15,11 +15,7 @@ Cam kết không thu thập thông tin người dùng
 Yêu cầu macOS 26.0 trở lên trên máy Apple Silicon (`arm64`), bàn phím hệ thống để ở `ABC` hoặc `U.S.`.
 
 1. Tải `Nevikey.dmg` trong mục Releases và kéo `Nevikey.app` vào `/Applications`.
-2. Bản phát hành dùng chữ ký ad-hoc (không qua Apple Notarization), lần đầu mở cần gỡ cờ cách ly trong Terminal:
-   ```bash
-   xattr -cr /Applications/Nevikey.app
-   ```
-3. Mở Nevikey và cấp quyền Trợ năng trong *Cài đặt hệ thống -> Quyền riêng tư & Bảo mật -> Trợ năng*.
+2. Mở Nevikey và cấp quyền Trợ năng trong *Cài đặt hệ thống -> Quyền riêng tư & Bảo mật -> Trợ năng*.
 
 ## Tự build
 
