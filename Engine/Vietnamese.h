@@ -1,0 +1,30 @@
+//
+//  Vietnamese.h
+//  Nevikey (based on OpenKey)
+//
+//  Created by Tuyen on 1/19/19.
+//  Copyright © 2019 Tuyen Mai. All rights reserved.
+//  Modified by Tony Dinh (Vikey) and for Nevikey, 2026. Licensed under GPL-3.0.
+//
+
+#ifndef Vietnamese_h
+#define Vietnamese_h
+#include "DataType.h"
+#include <vector>
+#include <map>
+
+using namespace std;
+
+extern map<Uint16, vector<vector<Uint16>>> _vowel;
+extern map<Uint16, vector<vector<Uint32>>> _vowelCombine;
+extern map<Uint16, vector<vector<Uint16>>> _vowelForMark;
+extern vector<vector<Uint16>> _consonantD;
+extern vector<vector<Uint16>> _consonantTable;
+extern vector<vector<Uint16>> _endConsonantTable;
+
+extern map<Uint32, vector<Uint16>> _unicodeTable;
+
+extern map<Uint32, Uint32> _characterMap;
+
+extern Uint16 keyCodeToCharacter(const Uint32& keyCode);
+#endif /* Vietnamese_h */

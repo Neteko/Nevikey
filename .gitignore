@@ -1,0 +1,9 @@
+.DS_Store
+xcuserdata/
+*.xcuserstate
+build/
+DerivedData/
+dist/
+tests/bin/
+tests/__pycache__/
+Nevikey.dmg

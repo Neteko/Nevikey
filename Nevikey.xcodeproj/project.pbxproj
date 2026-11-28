@@ -1,0 +1,538 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0A14B6AA98F5A3889CF31BC0 /* Vietnamese.cpp in Sources */ = {isa = PBXBuildFile; fileRef = A1B4C2CD522AE6BF32987A30 /* Vietnamese.cpp */; };
+		14BFDC951EE9CD7E80BB5E18 /* ExcludedApps.swift in Sources */ = {isa = PBXBuildFile; fileRef = 944D0E3BE9D21F98102F9CDE /* ExcludedApps.swift */; };
+		1A618912254B615563F9CF0B /* ServiceManagement.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B56C2A5AB191419846BDC0EF /* ServiceManagement.framework */; };
+		3CD7FCCEC4A3477052C3133F /* AudioToolbox.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 556EF3DFD5EAC39D4762560A /* AudioToolbox.framework */; };
+		416656B92B324897979F097B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8F398FD7432701178D97CBF9 /* Assets.xcassets */; };
+		48924E40395167ED6F8A99AE /* Carbon.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 66B41655865D35DB0C38834A /* Carbon.framework */; };
+		50CCBCAA56774DC1D44F6329 /* EventTapCore.mm in Sources */ = {isa = PBXBuildFile; fileRef = BC46F420005EAEB4E5EBC973 /* EventTapCore.mm */; };
+		58B3CA6A4890A6B58EF6EBCF /* SwitchToVietnamese.caf in Resources */ = {isa = PBXBuildFile; fileRef = 8071E30C963B734840E8B7ED /* SwitchToVietnamese.caf */; };
+		5D3098E266ECB582A219FEE8 /* Windows.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1045F88A75A1A2115C09A11 /* Windows.swift */; };
+		60AF38BE2F108A75B1D1C328 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43D4F4928E9ADD0E7558637E /* AppDelegate.swift */; };
+		6FCC2ADD346300328DAAD014 /* AppContext.mm in Sources */ = {isa = PBXBuildFile; fileRef = E9F70EA825E214CE259FBE6B /* AppContext.mm */; };
+		7B801BA542BC9008E29A9D80 /* Engine.cpp in Sources */ = {isa = PBXBuildFile; fileRef = F619D3B85D7E66D0FB2D7098 /* Engine.cpp */; };
+		7D0E6D246E40818A3D5B8F26 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26ABE55315A5F1423C66E515 /* OnboardingView.swift */; };
+		7DD4AF4A999C2E0256274C2C /* AcknowledgementsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC561F1186F94C5C32CDC82F /* AcknowledgementsView.swift */; };
+		7EBFF029A37AA41337B5A5C0 /* MenuBarContent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82B22CC6C9B8F31313E1EBE8 /* MenuBarContent.swift */; };
+		803CBD10F64AB69F9239FBED /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F43C95CD367DDA2DAD142B2 /* AppState.swift */; };
+		8046B53B041064B9F54C288A /* SwitchToEnglish.caf in Resources */ = {isa = PBXBuildFile; fileRef = 5F0CD916EF3F783A1DBF2C7F /* SwitchToEnglish.caf */; };
+		84D086B6E15AC1E9947A4532 /* NevikeyApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE6D3D263D6A095BE925D18B /* NevikeyApp.swift */; };
+		980ED911E31BF81BEAAF2274 /* ApplicationServices.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 07D96758F5D2C3AC43D7CAE5 /* ApplicationServices.framework */; };
+		A0D547467266EC459A5D4380 /* Preferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F73A5464F3B65705C2EC68F /* Preferences.swift */; };
+		AA9B04914230D95B61830513 /* LayoutCompat.mm in Sources */ = {isa = PBXBuildFile; fileRef = 6FEB8DC837C2FC4F0E9EBA85 /* LayoutCompat.mm */; };
+		AD33131B23DDE1B83DA6FC99 /* SmartSwitchKey.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 231F861A5DBB185599C8AA4C /* SmartSwitchKey.cpp */; };
+		B5CEA0CD7852B9BF967AFF0C /* SecureInputMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0F99392634734C839A349D0 /* SecureInputMonitor.swift */; };
+		BD384D041D283568B5AB8A20 /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4DA8AF5020F609910EA165FF /* Cocoa.framework */; };
+		D1BEF477FCCDA3EF8C9EAE06 /* Hotkey.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD574EED9F3384B7826EDC41 /* Hotkey.swift */; };
+		D28F62094DD93B8892DA7932 /* Acknowledgements.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF80551A020B7D452AEBE85A /* Acknowledgements.swift */; };
+		E4E40C2A7ABBBA60BD40D0A7 /* HotkeyRecorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 253585AAE971BC9648A239A4 /* HotkeyRecorder.swift */; };
+		E7DA201A818721BF411CFAD2 /* MainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F98407F2A43F6344CAFC4CAE /* MainView.swift */; };
+		F2F3B41A26B50BBE72BCE155 /* Brand.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E7093A238C76DF9AA5219CB /* Brand.swift */; };
+		FB04DC8E115806F147B6CA12 /* IOKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9169A9F7B23B41F8A5CB08B9 /* IOKit.framework */; };
+		FD8CA66C71E5E21CC812F30D /* MenuBarIcon.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F776571D5A8B8D87DC1AA39 /* MenuBarIcon.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		07D96758F5D2C3AC43D7CAE5 /* ApplicationServices.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ApplicationServices.framework; path = System/Library/Frameworks/ApplicationServices.framework; sourceTree = SDKROOT; };
+		0AD7FE93844EF0A6CA04C204 /* SmartSwitchKey.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SmartSwitchKey.h; sourceTree = "<group>"; };
+		0F73A5464F3B65705C2EC68F /* Preferences.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Preferences.swift; sourceTree = "<group>"; };
+		231F861A5DBB185599C8AA4C /* SmartSwitchKey.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = SmartSwitchKey.cpp; sourceTree = "<group>"; };
+		253585AAE971BC9648A239A4 /* HotkeyRecorder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotkeyRecorder.swift; sourceTree = "<group>"; };
+		26ABE55315A5F1423C66E515 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		43D4F4928E9ADD0E7558637E /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		43FED308E1009EA2380AC6D4 /* TeencodeData.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TeencodeData.h; sourceTree = "<group>"; };
+		4D33F183182DD480304AFCFB /* DataType.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = DataType.h; sourceTree = "<group>"; };
+		4DA8AF5020F609910EA165FF /* Cocoa.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Cocoa.framework; path = System/Library/Frameworks/Cocoa.framework; sourceTree = SDKROOT; };
+		4E7093A238C76DF9AA5219CB /* Brand.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Brand.swift; sourceTree = "<group>"; };
+		556EF3DFD5EAC39D4762560A /* AudioToolbox.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AudioToolbox.framework; path = System/Library/Frameworks/AudioToolbox.framework; sourceTree = SDKROOT; };
+		5F0CD916EF3F783A1DBF2C7F /* SwitchToEnglish.caf */ = {isa = PBXFileReference; path = SwitchToEnglish.caf; sourceTree = "<group>"; };
+		618A3907154E683C31605A1B /* BigramData.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = BigramData.h; sourceTree = "<group>"; };
+		66B41655865D35DB0C38834A /* Carbon.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Carbon.framework; path = System/Library/Frameworks/Carbon.framework; sourceTree = SDKROOT; };
+		6FEB8DC837C2FC4F0E9EBA85 /* LayoutCompat.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = LayoutCompat.mm; sourceTree = "<group>"; };
+		76D9404AA46714F4818DD2FB /* NevikeyCore.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NevikeyCore.h; sourceTree = "<group>"; };
+		774A656571269CE94F5A0E11 /* LayoutCompat.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = LayoutCompat.h; sourceTree = "<group>"; };
+		7F3EC2C8DD3FA95EBEC940D7 /* Nevikey.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Nevikey.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8071E30C963B734840E8B7ED /* SwitchToVietnamese.caf */ = {isa = PBXFileReference; path = SwitchToVietnamese.caf; sourceTree = "<group>"; };
+		82B22CC6C9B8F31313E1EBE8 /* MenuBarContent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarContent.swift; sourceTree = "<group>"; };
+		8BBAF71900908B7A2D3DD5C1 /* Engine.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Engine.h; sourceTree = "<group>"; };
+		8F398FD7432701178D97CBF9 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		8F776571D5A8B8D87DC1AA39 /* MenuBarIcon.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarIcon.swift; sourceTree = "<group>"; };
+		9169A9F7B23B41F8A5CB08B9 /* IOKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = IOKit.framework; path = System/Library/Frameworks/IOKit.framework; sourceTree = SDKROOT; };
+		944D0E3BE9D21F98102F9CDE /* ExcludedApps.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExcludedApps.swift; sourceTree = "<group>"; };
+		9F43C95CD367DDA2DAD142B2 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		A1B4C2CD522AE6BF32987A30 /* Vietnamese.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Vietnamese.cpp; sourceTree = "<group>"; };
+		A310438D36BE99A3E7580649 /* AppContext.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppContext.h; sourceTree = "<group>"; };
+		AF80551A020B7D452AEBE85A /* Acknowledgements.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Acknowledgements.swift; sourceTree = "<group>"; };
+		B0F99392634734C839A349D0 /* SecureInputMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecureInputMonitor.swift; sourceTree = "<group>"; };
+		B56C2A5AB191419846BDC0EF /* ServiceManagement.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ServiceManagement.framework; path = System/Library/Frameworks/ServiceManagement.framework; sourceTree = SDKROOT; };
+		BC46F420005EAEB4E5EBC973 /* EventTapCore.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = EventTapCore.mm; sourceTree = "<group>"; };
+		C01D54F5196E56762D23DBAE /* Nevikey-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "Nevikey-Bridging-Header.h"; sourceTree = "<group>"; };
+		C1045F88A75A1A2115C09A11 /* Windows.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Windows.swift; sourceTree = "<group>"; };
+		C417F4C1851EF022060D4B27 /* AutoSwitchData.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AutoSwitchData.h; sourceTree = "<group>"; };
+		C42E640BB4674C9586FAE396 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		CD574EED9F3384B7826EDC41 /* Hotkey.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Hotkey.swift; sourceTree = "<group>"; };
+		D4CB66D37D4614E69C7D5633 /* Nevikey.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Nevikey.entitlements; sourceTree = "<group>"; };
+		D80D81955BE21B2F934FB586 /* mac.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = mac.h; sourceTree = "<group>"; };
+		E600CC295668ACF0584F22FB /* Vietnamese.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Vietnamese.h; sourceTree = "<group>"; };
+		E9F70EA825E214CE259FBE6B /* AppContext.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = AppContext.mm; sourceTree = "<group>"; };
+		EC561F1186F94C5C32CDC82F /* AcknowledgementsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AcknowledgementsView.swift; sourceTree = "<group>"; };
+		EE6D3D263D6A095BE925D18B /* NevikeyApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NevikeyApp.swift; sourceTree = "<group>"; };
+		F619D3B85D7E66D0FB2D7098 /* Engine.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Engine.cpp; sourceTree = "<group>"; };
+		F98407F2A43F6344CAFC4CAE /* MainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A5E1E1F01A482D93C8994A1F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BD384D041D283568B5AB8A20 /* Cocoa.framework in Frameworks */,
+				48924E40395167ED6F8A99AE /* Carbon.framework in Frameworks */,
+				980ED911E31BF81BEAAF2274 /* ApplicationServices.framework in Frameworks */,
+				FB04DC8E115806F147B6CA12 /* IOKit.framework in Frameworks */,
+				1A618912254B615563F9CF0B /* ServiceManagement.framework in Frameworks */,
+				3CD7FCCEC4A3477052C3133F /* AudioToolbox.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		05F7A85D9F927038B6A65348 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				07D96758F5D2C3AC43D7CAE5 /* ApplicationServices.framework */,
+				556EF3DFD5EAC39D4762560A /* AudioToolbox.framework */,
+				66B41655865D35DB0C38834A /* Carbon.framework */,
+				4DA8AF5020F609910EA165FF /* Cocoa.framework */,
+				9169A9F7B23B41F8A5CB08B9 /* IOKit.framework */,
+				B56C2A5AB191419846BDC0EF /* ServiceManagement.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		10478C5FF19602674DDAE76C /* App */ = {
+			isa = PBXGroup;
+			children = (
+				43D4F4928E9ADD0E7558637E /* AppDelegate.swift */,
+				C42E640BB4674C9586FAE396 /* Info.plist */,
+				D4CB66D37D4614E69C7D5633 /* Nevikey.entitlements */,
+				EE6D3D263D6A095BE925D18B /* NevikeyApp.swift */,
+				1F9DEA2173BFDAD568B402DA /* Core */,
+				667C83D1391589DFD7EE20A9 /* Model */,
+				77BE06F0C665E3713812FDD6 /* Resources */,
+				7AB96619EDEF39EA908B31AE /* Views */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		1F9DEA2173BFDAD568B402DA /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				A310438D36BE99A3E7580649 /* AppContext.h */,
+				E9F70EA825E214CE259FBE6B /* AppContext.mm */,
+				BC46F420005EAEB4E5EBC973 /* EventTapCore.mm */,
+				774A656571269CE94F5A0E11 /* LayoutCompat.h */,
+				6FEB8DC837C2FC4F0E9EBA85 /* LayoutCompat.mm */,
+				C01D54F5196E56762D23DBAE /* Nevikey-Bridging-Header.h */,
+				76D9404AA46714F4818DD2FB /* NevikeyCore.h */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		21C7EAC234C84F825FF050D2 /* Sounds */ = {
+			isa = PBXGroup;
+			children = (
+				5F0CD916EF3F783A1DBF2C7F /* SwitchToEnglish.caf */,
+				8071E30C963B734840E8B7ED /* SwitchToVietnamese.caf */,
+			);
+			path = Sounds;
+			sourceTree = "<group>";
+		};
+		2637F677F5DF38AD22738C66 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				7F3EC2C8DD3FA95EBEC940D7 /* Nevikey.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		667C83D1391589DFD7EE20A9 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				AF80551A020B7D452AEBE85A /* Acknowledgements.swift */,
+				9F43C95CD367DDA2DAD142B2 /* AppState.swift */,
+				4E7093A238C76DF9AA5219CB /* Brand.swift */,
+				944D0E3BE9D21F98102F9CDE /* ExcludedApps.swift */,
+				CD574EED9F3384B7826EDC41 /* Hotkey.swift */,
+				0F73A5464F3B65705C2EC68F /* Preferences.swift */,
+				B0F99392634734C839A349D0 /* SecureInputMonitor.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		75AD4BB3A8CD6AB2863462B8 /* Engine */ = {
+			isa = PBXGroup;
+			children = (
+				C417F4C1851EF022060D4B27 /* AutoSwitchData.h */,
+				618A3907154E683C31605A1B /* BigramData.h */,
+				4D33F183182DD480304AFCFB /* DataType.h */,
+				F619D3B85D7E66D0FB2D7098 /* Engine.cpp */,
+				8BBAF71900908B7A2D3DD5C1 /* Engine.h */,
+				231F861A5DBB185599C8AA4C /* SmartSwitchKey.cpp */,
+				0AD7FE93844EF0A6CA04C204 /* SmartSwitchKey.h */,
+				43FED308E1009EA2380AC6D4 /* TeencodeData.h */,
+				A1B4C2CD522AE6BF32987A30 /* Vietnamese.cpp */,
+				E600CC295668ACF0584F22FB /* Vietnamese.h */,
+				9D77A79B4E73BB82B6DCA44E /* platforms */,
+			);
+			path = Engine;
+			sourceTree = "<group>";
+		};
+		77BE06F0C665E3713812FDD6 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				8F398FD7432701178D97CBF9 /* Assets.xcassets */,
+				21C7EAC234C84F825FF050D2 /* Sounds */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		7AB96619EDEF39EA908B31AE /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				EC561F1186F94C5C32CDC82F /* AcknowledgementsView.swift */,
+				253585AAE971BC9648A239A4 /* HotkeyRecorder.swift */,
+				F98407F2A43F6344CAFC4CAE /* MainView.swift */,
+				82B22CC6C9B8F31313E1EBE8 /* MenuBarContent.swift */,
+				8F776571D5A8B8D87DC1AA39 /* MenuBarIcon.swift */,
+				26ABE55315A5F1423C66E515 /* OnboardingView.swift */,
+				C1045F88A75A1A2115C09A11 /* Windows.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		9D77A79B4E73BB82B6DCA44E /* platforms */ = {
+			isa = PBXGroup;
+			children = (
+				D80D81955BE21B2F934FB586 /* mac.h */,
+			);
+			path = platforms;
+			sourceTree = "<group>";
+		};
+		CA96AA7E3F0C46A833A8A98B = {
+			isa = PBXGroup;
+			children = (
+				10478C5FF19602674DDAE76C /* App */,
+				75AD4BB3A8CD6AB2863462B8 /* Engine */,
+				05F7A85D9F927038B6A65348 /* Frameworks */,
+				2637F677F5DF38AD22738C66 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		35B62693EB315BFD4398F8A5 /* Nevikey */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4CC7FCF9276D02C307EAE993 /* Build configuration list for PBXNativeTarget "Nevikey" */;
+			buildPhases = (
+				446774118B1291447E46E244 /* Sources */,
+				3F5CF3C37E6715DD547D5F10 /* Resources */,
+				A5E1E1F01A482D93C8994A1F /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Nevikey;
+			packageProductDependencies = (
+			);
+			productName = Nevikey;
+			productReference = 7F3EC2C8DD3FA95EBEC940D7 /* Nevikey.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6F1B6EACD3DDA7C763B30F95 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = 1798FD9DA1ECCAD902678A16 /* Build configuration list for PBXProject "Nevikey" */;
+			developmentRegion = vi;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				vi,
+			);
+			mainGroup = CA96AA7E3F0C46A833A8A98B;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 2637F677F5DF38AD22738C66 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				35B62693EB315BFD4398F8A5 /* Nevikey */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3F5CF3C37E6715DD547D5F10 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				416656B92B324897979F097B /* Assets.xcassets in Resources */,
+				8046B53B041064B9F54C288A /* SwitchToEnglish.caf in Resources */,
+				58B3CA6A4890A6B58EF6EBCF /* SwitchToVietnamese.caf in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		446774118B1291447E46E244 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D28F62094DD93B8892DA7932 /* Acknowledgements.swift in Sources */,
+				7DD4AF4A999C2E0256274C2C /* AcknowledgementsView.swift in Sources */,
+				6FCC2ADD346300328DAAD014 /* AppContext.mm in Sources */,
+				60AF38BE2F108A75B1D1C328 /* AppDelegate.swift in Sources */,
+				803CBD10F64AB69F9239FBED /* AppState.swift in Sources */,
+				F2F3B41A26B50BBE72BCE155 /* Brand.swift in Sources */,
+				7B801BA542BC9008E29A9D80 /* Engine.cpp in Sources */,
+				50CCBCAA56774DC1D44F6329 /* EventTapCore.mm in Sources */,
+				14BFDC951EE9CD7E80BB5E18 /* ExcludedApps.swift in Sources */,
+				D1BEF477FCCDA3EF8C9EAE06 /* Hotkey.swift in Sources */,
+				E4E40C2A7ABBBA60BD40D0A7 /* HotkeyRecorder.swift in Sources */,
+				AA9B04914230D95B61830513 /* LayoutCompat.mm in Sources */,
+				E7DA201A818721BF411CFAD2 /* MainView.swift in Sources */,
+				7EBFF029A37AA41337B5A5C0 /* MenuBarContent.swift in Sources */,
+				FD8CA66C71E5E21CC812F30D /* MenuBarIcon.swift in Sources */,
+				84D086B6E15AC1E9947A4532 /* NevikeyApp.swift in Sources */,
+				7D0E6D246E40818A3D5B8F26 /* OnboardingView.swift in Sources */,
+				A0D547467266EC459A5D4380 /* Preferences.swift in Sources */,
+				B5CEA0CD7852B9BF967AFF0C /* SecureInputMonitor.swift in Sources */,
+				AD33131B23DDE1B83DA6FC99 /* SmartSwitchKey.cpp in Sources */,
+				0A14B6AA98F5A3889CF31BC0 /* Vietnamese.cpp in Sources */,
+				5D3098E266ECB582A219FEE8 /* Windows.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		37CD313F4E0703617AF5997B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "c++17";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.10;
+			};
+			name = Debug;
+		};
+		B3BB0723624C65AF5A2A61F1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = App/Nevikey.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				HEADER_SEARCH_PATHS = (
+					"$(SRCROOT)/Engine",
+					"$(SRCROOT)/Engine/platforms",
+					"$(SRCROOT)/App/Core",
+				);
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = thevi.keyneteko;
+				PRODUCT_NAME = Nevikey;
+				SDKROOT = macosx;
+				SWIFT_OBJC_BRIDGING_HEADER = "App/Core/Nevikey-Bridging-Header.h";
+			};
+			name = Release;
+		};
+		B3F1D65ACBAB60B297151E66 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "c++17";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.10;
+			};
+			name = Release;
+		};
+		D1F897D9A9BF792824EDE11B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = App/Nevikey.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				HEADER_SEARCH_PATHS = (
+					"$(SRCROOT)/Engine",
+					"$(SRCROOT)/Engine/platforms",
+					"$(SRCROOT)/App/Core",
+				);
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = thevi.keyneteko;
+				PRODUCT_NAME = Nevikey;
+				SDKROOT = macosx;
+				SWIFT_OBJC_BRIDGING_HEADER = "App/Core/Nevikey-Bridging-Header.h";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1798FD9DA1ECCAD902678A16 /* Build configuration list for PBXProject "Nevikey" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				37CD313F4E0703617AF5997B /* Debug */,
+				B3F1D65ACBAB60B297151E66 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		4CC7FCF9276D02C307EAE993 /* Build configuration list for PBXNativeTarget "Nevikey" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D1F897D9A9BF792824EDE11B /* Debug */,
+				B3BB0723624C65AF5A2A61F1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 6F1B6EACD3DDA7C763B30F95 /* Project object */;
+}

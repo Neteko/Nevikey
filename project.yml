@@ -1,0 +1,67 @@
+name: Nevikey
+options:
+  bundleIdPrefix: thevi
+  developmentLanguage: vi
+  deploymentTarget:
+    macOS: "26.0"
+  createIntermediateGroups: true
+  xcodeVersion: "16.0"
+
+settings:
+  base:
+    MACOSX_DEPLOYMENT_TARGET: "26.0"
+    ARCHS: arm64
+    SWIFT_VERSION: "5.10"
+    CLANG_CXX_LANGUAGE_STANDARD: "c++17"
+    CLANG_CXX_LIBRARY: "libc++"
+    CLANG_ENABLE_OBJC_ARC: YES
+    ENABLE_HARDENED_RUNTIME: YES
+    ENABLE_USER_SCRIPT_SANDBOXING: NO
+
+targets:
+  Nevikey:
+    type: application
+    platform: macOS
+    sources:
+      - path: App
+        excludes:
+          - "**/*.md"
+          - "**/.DS_Store"
+          - "Core/NevikeyCoreTestable.h"
+      - path: Engine
+        excludes:
+          - "**/*.md"
+          - "**/.DS_Store"
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: thevi.keyneteko
+        PRODUCT_NAME: Nevikey
+        MARKETING_VERSION: "1.0.0"
+        CURRENT_PROJECT_VERSION: "1"
+        INFOPLIST_FILE: App/Info.plist
+        CODE_SIGN_ENTITLEMENTS: App/Nevikey.entitlements
+        SWIFT_OBJC_BRIDGING_HEADER: App/Core/Nevikey-Bridging-Header.h
+        HEADER_SEARCH_PATHS:
+          - "$(SRCROOT)/Engine"
+          - "$(SRCROOT)/Engine/platforms"
+          - "$(SRCROOT)/App/Core"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        COMBINE_HIDPI_IMAGES: YES
+    dependencies:
+      - sdk: Cocoa.framework
+      - sdk: Carbon.framework
+      - sdk: ApplicationServices.framework
+      - sdk: IOKit.framework
+      - sdk: ServiceManagement.framework
+      - sdk: AudioToolbox.framework
+
+schemes:
+  Nevikey:
+    build:
+      targets:
+        Nevikey: all
+    run:
+      environmentVariables:
+        - variable: OS_ACTIVITY_MODE
+          value: disable
+          isEnabled: true
