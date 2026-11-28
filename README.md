@@ -9,6 +9,7 @@ Các thay đổi chính khác so với bản gốc:
 - Tắt bộ gõ theo từng app, nhận diện được cả game Windows chạy qua Wine, CrossOver, Whisky và Steam.
 - Bỏ qua phím giữ đè (autorepeat) để không làm hỏng chữ đang gõ, tự phục hồi EventTap bằng sự kiện hệ thống (không chạy vòng lặp ngầm) và báo khi có app chiếm Secure Input.
 
+Cam kết không thu thập thông tin người dùng
 ## Cài đặt
 
 Yêu cầu macOS 26.0 trở lên trên máy Apple Silicon (`arm64`), bàn phím hệ thống để ở `ABC` hoặc `U.S.`.
