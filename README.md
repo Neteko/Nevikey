@@ -5,7 +5,7 @@ Bản fork tuỳ biến từ [Vikey](https://github.com/tonyminibot/Vikey) cho m
 Khác với Vikey gốc (tự chuyển qua lại hai chế độ V và E), Nevikey giữ cố định ở chế độ V khi gõ đan xen: gặp từ tiếng Anh bộ gõ tự trả về chữ gốc lúc ngắt từ mà không nhảy sang E, còn khi bạn chủ động bật E thì mọi phím đi thẳng không tự nhảy ngược về V. Bấm `Backspace` ngay sau khi từ vừa tự trả để giữ lại tiếng Việt; chuyển nhanh V/E bằng `⌥Z`.
 
 Các thay đổi chính khác so với bản gốc:
-- Xử lý lỗi lặp hoặc mất chữ khi có khung gợi ý tự điền trên Spotlight của macOS 26+ (`Spotlight` và `campo`) cũng như thanh địa chỉ trình duyệt.
+- Xử lý lỗi lặp hoặc mất chữ khi có khung gợi ý tự điền trên Spotlight của macOS 26+, cũng như thanh địa chỉ trình duyệt.
 - Tắt bộ gõ theo từng app, nhận diện được cả game Windows chạy qua Wine, CrossOver, Whisky và Steam.
 - Bỏ qua phím giữ đè (autorepeat) để không làm hỏng chữ đang gõ, tự phục hồi EventTap bằng sự kiện hệ thống (không chạy vòng lặp ngầm) và báo khi có app chiếm Secure Input.
 
