@@ -34,7 +34,7 @@ Nevikey is a customized macOS fork of [Vikey](https://github.com/tonyminibot/Vik
 
 Instead of switching modes in both directions, Nevikey uses asymmetric V/E behavior: V mode types Telex Vietnamese and restores English words on word breaks while staying in V mode (press `Backspace` right away to undo), whereas E mode is strict pass-through and never auto-switches back to V. Toggle V/E with `⌥Z`.
 
-Other changes in this fork include safe deletion around inline completion in macOS 26+ Spotlight (`Spotlight` and `campo`) and browser address bars, per-app exclusions with Wine/CrossOver/Whisky/Steam game detection, autorepeat pass-through, event-driven EventTap recovery without background polling, and a Secure Input blocker indicator.
+Other changes in this fork include safe deletion around inline completion in macOS 26+ Spotlight and browser address bars, per-app exclusions with Wine/CrossOver/Whisky/Steam game detection, autorepeat pass-through, event-driven EventTap recovery without background polling, and a Secure Input blocker indicator.
 
 To install from Releases, drag `Nevikey.app` from `Nevikey.dmg` to `/Applications`, run `xattr -cr /Applications/Nevikey.app` once in Terminal, and grant Accessibility permission in *System Settings -> Privacy & Security -> Accessibility*. Build and test from source with the commands above.
 
